@@ -2,7 +2,7 @@
 
 Studi kasus supplier selection: apakah pemasok termurah selalu menjadi pilihan terbaik? Empat calon pemasok dibandingkan dengan data, SWOT Analysis, dan Formulir Evaluasi Supplier, lalu diberi peringkat untuk menentukan mitra pemasok yang paling strategis.
 
-![Ranking skor evaluasi pemasok](supplier-selection-ranking.png)
+![Ranking skor evaluasi pemasok](supplier-selection-ranking-1.svg)
 
 ## Catatan penting
 
